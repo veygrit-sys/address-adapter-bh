@@ -1,0 +1,21 @@
+{
+  "name": "@veygrit/address-adapter-bh",
+  "version": "0.1.0",
+  "description": "Candidate-only Bahrain governorate and public postal-zone adapter with attributed official open data",
+  "type": "module",
+  "exports": "./src/index.js",
+  "files": [
+    "src",
+    "data",
+    "README.md",
+    "SOURCES.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
